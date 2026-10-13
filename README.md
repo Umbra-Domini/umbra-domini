@@ -15,6 +15,7 @@ Here's some things I made that you might like:
 * **[Pico-Flash-GUI](https://github.com/Umbra-Domini/pico-flash-gui)** — A GUI for pico-ducky automatic flashing
 * **[PixelPull](https://github.com/Umbra-Domini/PixelPull)** — Hover over any image and grab its URL, copy it, or download it — bypasses right-click restrictions (works on paid Canva graphics)
 * **[Spotify Widget](https://github.com/Umbra-Domini/spotify-widget)** — A translucent glass-style Linux desktop music widget with playback controls, album art, and customizable settings
+* **[Un-Mask](https://un-mask.netlify.app/)** — A collection of browser-based privacy tools. Inspect and remove file metadata, analyze suspicious links without opening them, and more. Includes a Metadata Viewer and Link Inspector, with hash checking and email header analysis planned.
 
 ---
 
