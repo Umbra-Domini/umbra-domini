@@ -17,6 +17,10 @@ Here's some things I made that you might like:
 * **[Spotify Widget](https://github.com/Umbra-Domini/spotify-widget)** — A translucent glass-style Linux desktop music widget with playback controls, album art, and customizable settings
 * **[Un-Mask](https://un-mask.netlify.app/)** — A collection of browser-based privacy tools. Inspect and remove file metadata, analyze suspicious links without opening them, and more. Includes a Metadata Viewer and Link Inspector, with hash checking and email header analysis planned.
 
+<p align="center">
+  <img src="./terminal.svg" alt="terminal">
+</p>
+
 ---
 
 `JavaScript` `Python` `Node.js` `Express` `Firebase` `Google Cloud`
