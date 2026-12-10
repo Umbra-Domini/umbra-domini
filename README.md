@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./readme-assets/header.svg" width="100%" alt="UmbraDomini (Manraaj Singh)">
+  <img src="./readme-assets/header.svg" width="75%" alt="UmbraDomini (Manraaj Singh)">
 </p>
 
 <p align="center">
@@ -8,16 +8,10 @@
   <a href="https://www.instagram.com/raaj.s.05/">Instagram</a>
 </p>
 
-## About Me
-
-I'm a CIS student at UFV interested in full stack and cybersecurity. I build browser extensions, Linux and Python tools, and clean, minimal websites. Most projects start with a small annoyance I want to fix.
-
-> *"I build tools I wish already existed."*
-
-## Projects
+<p align="center">CIS student at UFV into full stack and cybersecurity. <i>"I build tools I wish already existed."</i></p>
 
 <p align="center">
-  <img src="./readme-assets/projects.svg" width="100%" alt="Animated file explorer showing my projects">
+  <img src="./readme-assets/projects.svg" width="85%" alt="Animated file explorer showing my projects">
 </p>
 
 <details>
@@ -40,6 +34,6 @@ I'm a CIS student at UFV interested in full stack and cybersecurity. I build bro
 
 </details>
 
-## Tech Stack
-
-`JavaScript` `Python` `Node.js` `Express` `Firebase` `Google Cloud` `HTML` `CSS` `Chrome Extensions` `REST APIs` `WebSockets`
+<p align="center">
+  <code>JavaScript</code> <code>Python</code> <code>Node.js</code> <code>Express</code> <code>Firebase</code> <code>Google Cloud</code> <code>HTML</code> <code>CSS</code> <code>Chrome Extensions</code> <code>REST APIs</code> <code>WebSockets</code>
+</p>
