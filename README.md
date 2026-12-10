@@ -11,7 +11,7 @@
 <p align="center">CIS student at UFV into full stack and cybersecurity. <i>"I build tools I wish already existed."</i></p>
 
 <p align="center">
-  <img src="./readme-assets/project.svg" width="85%" alt="Animated file explorer showing my projects">
+  <img src="./readme-assets/projects.svg" width="85%" alt="Animated file explorer showing my projects">
 </p>
 
 <details>
