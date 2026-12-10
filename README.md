@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./readme-assets/header.svg" width="75%" alt="UmbraDomini (Manraaj Singh)">
+  <img src="./readme-assets/header.svg" width="85%" alt="UmbraDomini (Manraaj Singh)">
 </p>
 
 <p align="center">
