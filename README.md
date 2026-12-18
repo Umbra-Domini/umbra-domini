@@ -19,6 +19,7 @@
 
 | Type | Project | What it does |
 | --- | --- | --- |
+| Website | [**Un-Mask**](https://github.com/Umbra-Domini/UnMask) ([live](https://un-mask.netlify.app/)) | Privacy tools that run in your browser |
 | Extensions | [**BitShell**](https://github.com/Umbra-Domini/BitShell) | Binary, hex, decimal, text and Base64 converter |
 | Extensions | [**CineLookup**](https://github.com/Umbra-Domini/CineLookup) | Right-click text to search movie sites |
 | Extensions | [**SkribblPro**](https://github.com/Umbra-Domini/SkribblPro) | Word suggestions for skribbl.io |
@@ -28,7 +29,6 @@
 | Linux | [**tock-linux**](https://github.com/Umbra-Domini/tock-linux) | Flip clock screensaver |
 | Python | [**MegaCalc**](https://github.com/Umbra-Domini/MegaCalc) | Step by step PreCalc 12 terminal calculator |
 | Hackathon | [**Mentora**](https://github.com/Umbra-Domini/Mentora) | AI tutoring app, built with [Sukhraj Sandhar](https://github.com/sukhrajsandhar) |
-| Website | [**Un-Mask**](https://un-mask.netlify.app/) | Privacy tools that run in your browser |
 | Widgets | [**Spotify Widget**](https://github.com/Umbra-Domini/spotify-widget) | Glass style music widget for Linux |
 | Widgets | [**Clock Widget**](https://github.com/Umbra-Domini/clock-widget) | Desktop clock widget |
 
