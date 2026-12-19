@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://umbradomini.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="mailto:manraaj05@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/raaj.s.05/">Instagram</a>
 </p>
 
 <p align="center"><i>"I build tools I wish already existed."</i></p>
