@@ -13,8 +13,8 @@
   <img src="./readme-assets/projects.svg" width="85%" alt="Animated file explorer showing my projects">
 </p>
 
-<br>
-
-<img src="readme-assets/stack.svg" alt="Tech stack" width="620">
+<p align="center">
+  <img src="readme-assets/stack.svg" alt="Tech stack" width="860">
+</p>
 
 </div>
