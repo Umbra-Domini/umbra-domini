@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="96" viewBox="0 0 720 96" role="img" aria-label="Tech stack">
-  <rect width="720" height="96" rx="16" fill="#1a1a1c"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1" text-anchor="middle" fill="#9a9aa2">
-    <text x="360" y="40">JavaScript<tspan fill="#45454c">  ·  </tspan>Python<tspan fill="#45454c">  ·  </tspan>HTML<tspan fill="#45454c">  ·  </tspan>CSS<tspan fill="#45454c">  ·  </tspan>Node.js<tspan fill="#45454c">  ·  </tspan>Express</text>
-    <text x="360" y="64">REST APIs<tspan fill="#45454c">  ·  </tspan>WebSockets<tspan fill="#45454c">  ·  </tspan>Firebase<tspan fill="#45454c">  ·  </tspan>Google Cloud<tspan fill="#45454c">  ·  </tspan>Chrome Extensions</text>
-  </g>
-</svg>
