@@ -15,16 +15,17 @@
 
 <div align="center">
 
-<details open>
+<details>
 <summary><b>All project links</b></summary>
 <br>
 
 | Type | Project | What it does |
 | :-- | :-- | :-- |
-| Website | [<img src="readme-assets/featured.svg" width="76" height="20" align="absmiddle" alt="Featured"> **ReadmeMotion**](https://github.com/Umbra-Domini/ReadmeMotion) | Animated sections for your GitHub README |
-| Extension | [<img src="readme-assets/featured.svg" width="76" height="20" align="absmiddle" alt="Featured"> **BitShell**](https://github.com/Umbra-Domini/BitShell) | Binary, hex, decimal, text and Base64 converter |
-| Website | [<img src="readme-assets/featured.svg" width="76" height="20" align="absmiddle" alt="Featured"> **Un-Mask**](https://github.com/Umbra-Domini/UnMask) · [live](https://un-mask.netlify.app/) | Privacy tools that run in your browser |
-| Hackathon | [<img src="readme-assets/featured.svg" width="76" height="20" align="absmiddle" alt="Featured"> **Mentora**](https://github.com/Umbra-Domini/Mentora) | AI tutoring app, built with [Sukhraj Sandhar](https://github.com/sukhrajsandhar) |
+| Website | [**ReadmeMotion**](https://github.com/Umbra-Domini/ReadmeMotion) | Animated sections for your GitHub README |
+| Extension | [**BitShell**](https://github.com/Umbra-Domini/BitShell) | Binary, hex, decimal, text and Base64 converter |
+| Website | [**Un-Mask**](https://github.com/Umbra-Domini/UnMask) · [live](https://un-mask.netlify.app/) | Privacy tools that run in your browser |
+| Hackathon | [**Mentora**](https://github.com/Umbra-Domini/Mentora) | AI tutoring app, built with [Sukhraj Sandhar](https://github.com/sukhrajsandhar) |
+| Security | [**threat-lists**](https://github.com/Umbra-Domini/threat-lists) | Threat lists |
 | Extension | [**CineLookup**](https://github.com/Umbra-Domini/CineLookup) | Right-click text to search movie sites |
 | Extension | [**SkribblPro**](https://github.com/Umbra-Domini/SkribblPro) | Word suggestions for skribbl.io |
 | Extension | [**PixelPull**](https://github.com/Umbra-Domini/PixelPull) | Hover over an image to copy, download or grab its URL |
