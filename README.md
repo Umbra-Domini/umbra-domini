@@ -16,13 +16,15 @@
 <div align="center">
 
 <details>
-<summary><b>All project links</b></summary>
+<summary><img src="readme-assets/toggle.svg" width="190" height="36" alt="All project links"></summary>
 <br>
 
 | Type | Project | What it does |
 | :-- | :-- | :-- |
-| Website | [**Un-Mask**](https://github.com/Umbra-Domini/UnMask) · [live](https://un-mask.netlify.app/) | Privacy tools that run in your browser |
-| Extension | [**BitShell**](https://github.com/Umbra-Domini/BitShell) | Binary, hex, decimal, text and Base64 converter |
+| Website | <img src="readme-assets/featured.svg" width="76" height="20" alt="Featured"> [**ReadmeMotion**](https://github.com/Umbra-Domini/ReadmeMotion) | Animated sections for your GitHub README |
+| Extension | <img src="readme-assets/featured.svg" width="76" height="20" alt="Featured"> [**BitShell**](https://github.com/Umbra-Domini/BitShell) | Binary, hex, decimal, text and Base64 converter |
+| Website | <img src="readme-assets/featured.svg" width="76" height="20" alt="Featured"> [**Un-Mask**](https://github.com/Umbra-Domini/UnMask) · [live](https://un-mask.netlify.app/) | Privacy tools that run in your browser |
+| Hackathon | <img src="readme-assets/featured.svg" width="76" height="20" alt="Featured"> [**Mentora**](https://github.com/Umbra-Domini/Mentora) | AI tutoring app, built with [Sukhraj Sandhar](https://github.com/sukhrajsandhar) |
 | Extension | [**CineLookup**](https://github.com/Umbra-Domini/CineLookup) | Right-click text to search movie sites |
 | Extension | [**SkribblPro**](https://github.com/Umbra-Domini/SkribblPro) | Word suggestions for skribbl.io |
 | Extension | [**PixelPull**](https://github.com/Umbra-Domini/PixelPull) | Hover over an image to copy, download or grab its URL |
@@ -30,7 +32,6 @@
 | Linux | [**pico-flash**](https://github.com/Umbra-Domini/pico-flash) | One command pico-ducky flash script |
 | Linux | [**tock-linux**](https://github.com/Umbra-Domini/tock-linux) | Flip clock screensaver |
 | Python | [**MegaCalc**](https://github.com/Umbra-Domini/MegaCalc) | Step by step PreCalc 12 terminal calculator |
-| Hackathon | [**Mentora**](https://github.com/Umbra-Domini/Mentora) | AI tutoring app, built with [Sukhraj Sandhar](https://github.com/sukhrajsandhar) |
 | Widget | [**Spotify Widget**](https://github.com/Umbra-Domini/spotify-widget) | Glass style music widget for Linux |
 | Widget | [**Clock Widget**](https://github.com/Umbra-Domini/clock-widget) | Desktop clock widget |
 
