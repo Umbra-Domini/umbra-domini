@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="readme-assets/stack.svg" alt="Tech stack" width="860">
+  <img src="readme-assets/stack-min.svg" alt="Tech stack" width="720">
 </p>
 
 </div>
