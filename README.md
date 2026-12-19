@@ -13,26 +13,42 @@
   <img src="./readme-assets/projects.svg" width="85%" alt="Animated file explorer showing my projects">
 </p>
 
+<div align="center">
+
 <details>
 <summary><b>All project links</b></summary>
+<br>
 
 | Type | Project | What it does |
-| --- | --- | --- |
-| Website | [**Un-Mask**](https://github.com/Umbra-Domini/UnMask) ([live](https://un-mask.netlify.app/)) | Privacy tools that run in your browser |
-| Extensions | [**BitShell**](https://github.com/Umbra-Domini/BitShell) | Binary, hex, decimal, text and Base64 converter |
-| Extensions | [**CineLookup**](https://github.com/Umbra-Domini/CineLookup) | Right-click text to search movie sites |
-| Extensions | [**SkribblPro**](https://github.com/Umbra-Domini/SkribblPro) | Word suggestions for skribbl.io |
-| Extensions | [**PixelPull**](https://github.com/Umbra-Domini/PixelPull) | Hover over an image to copy, download or grab its URL |
+| :-- | :-- | :-- |
+| Website | [**Un-Mask**](https://github.com/Umbra-Domini/UnMask) · [live](https://un-mask.netlify.app/) | Privacy tools that run in your browser |
+| Extension | [**BitShell**](https://github.com/Umbra-Domini/BitShell) | Binary, hex, decimal, text and Base64 converter |
+| Extension | [**CineLookup**](https://github.com/Umbra-Domini/CineLookup) | Right-click text to search movie sites |
+| Extension | [**SkribblPro**](https://github.com/Umbra-Domini/SkribblPro) | Word suggestions for skribbl.io |
+| Extension | [**PixelPull**](https://github.com/Umbra-Domini/PixelPull) | Hover over an image to copy, download or grab its URL |
 | Linux | [**pico-flash-gui**](https://github.com/Umbra-Domini/pico-flash-gui) | GUI that automates flashing a pico-ducky |
 | Linux | [**pico-flash**](https://github.com/Umbra-Domini/pico-flash) | One command pico-ducky flash script |
 | Linux | [**tock-linux**](https://github.com/Umbra-Domini/tock-linux) | Flip clock screensaver |
 | Python | [**MegaCalc**](https://github.com/Umbra-Domini/MegaCalc) | Step by step PreCalc 12 terminal calculator |
 | Hackathon | [**Mentora**](https://github.com/Umbra-Domini/Mentora) | AI tutoring app, built with [Sukhraj Sandhar](https://github.com/sukhrajsandhar) |
-| Widgets | [**Spotify Widget**](https://github.com/Umbra-Domini/spotify-widget) | Glass style music widget for Linux |
-| Widgets | [**Clock Widget**](https://github.com/Umbra-Domini/clock-widget) | Desktop clock widget |
+| Widget | [**Spotify Widget**](https://github.com/Umbra-Domini/spotify-widget) | Glass style music widget for Linux |
+| Widget | [**Clock Widget**](https://github.com/Umbra-Domini/clock-widget) | Desktop clock widget |
 
 </details>
 
-<p align="center">
-  <code>JavaScript</code> <code>Python</code> <code>Node.js</code> <code>Express</code> <code>Firebase</code> <code>Google Cloud</code> <code>HTML</code> <code>CSS</code> <code>Chrome Extensions</code> <code>REST APIs</code> <code>WebSockets</code>
-</p>
+<br>
+
+<img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&labelColor=1e2327" alt="JavaScript">
+<img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&labelColor=1e2327" alt="Python">
+<img src="https://img.shields.io/badge/Node.js-3fb950?style=flat-square&labelColor=1e2327" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-8b949e?style=flat-square&labelColor=1e2327" alt="Express">
+<img src="https://img.shields.io/badge/Firebase-ffa611?style=flat-square&labelColor=1e2327" alt="Firebase">
+<img src="https://img.shields.io/badge/Google_Cloud-4285f4?style=flat-square&labelColor=1e2327" alt="Google Cloud">
+<br>
+<img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&labelColor=1e2327" alt="HTML">
+<img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&labelColor=1e2327" alt="CSS">
+<img src="https://img.shields.io/badge/Chrome_Extensions-4285f4?style=flat-square&labelColor=1e2327" alt="Chrome Extensions">
+<img src="https://img.shields.io/badge/REST_APIs-a371f7?style=flat-square&labelColor=1e2327" alt="REST APIs">
+<img src="https://img.shields.io/badge/WebSockets-3fb950?style=flat-square&labelColor=1e2327" alt="WebSockets">
+
+</div>
