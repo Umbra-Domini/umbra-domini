@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-label="Terminal">
+<title>Terminal</title>
+<style>
+.t{transform-box:fill-box;transform-origin:center;animation:k 10s infinite both cubic-bezier(.22,.7,.2,1)}
+@keyframes k{0%,17%{opacity:0;transform:translateY(8px) scale(.9)}24%,86%{opacity:1;transform:translateY(0) scale(1)}93%,100%{opacity:0;transform:translateY(0) scale(1)}}
+@media (prefers-reduced-motion:reduce){.t{animation:none;opacity:1;transform:none}}
+</style>
+<g class="t">
+<rect x="4.5" y="4.5" width="63" height="63" rx="14" fill="#1a1a1c" stroke="#26262a"/>
+<g transform="translate(20 20)"><g transform="scale(1.3333333333333333)" fill="none" stroke="#c9c9d0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></g></g>
+</g>
+</svg>
